@@ -4,12 +4,13 @@ from sqlalchemy.orm import sessionmaker
 
 # Configuración de tu DB en Railway
 DB_USER = "root"
-DB_PASSWORD = "YgCpmrXuBowXTSsFYTbNBXojTJcviRQb"
-DB_HOST = "interchange.proxy.rlwy.net"
-DB_PORT = "34610"
-DB_NAME = "railway"
+DB_PASSWORD = ""  # si tu MySQL local no tiene clave, déjalo vacío
+DB_HOST = "localhost"
+DB_PORT = "3306"  # el puerto por defecto de MySQL
+DB_NAME = "miapi" 
 
 SQLALCHEMY_DATABASE_URL = f"mysql+pymysql://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+
 
 # Conexión
 engine = create_engine(SQLALCHEMY_DATABASE_URL)
